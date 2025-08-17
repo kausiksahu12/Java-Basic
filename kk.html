@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NovaSphere - Explore Beyond</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f0f2f;
+      color: #fff;
+    }
+
+    header {
+      background: linear-gradient(to right, #1e1e60, #3a3a90);
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #fff;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d') center/cover no-repeat;
+      height: 85vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      text-shadow: 1px 1px 4px #000;
+    }
+
+    .hero .btn {
+      margin-top: 20px;
+      padding: 12px 30px;
+      background: linear-gradient(135deg, #8e2de2, #4a00e0);
+      border: none;
+      border-radius: 50px;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .hero .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 20px rgba(255, 255, 255, 0.3);
+    }
+
+    .cards {
+      display: flex;
+      justify-content: space-around;
+      padding: 4rem 2rem;
+      background: #1c1c3c;
+    }
+
+    .card {
+      background: #292955;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+      width: 250px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #0c0c24;
+      padding: 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>NovaSphere</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Explore</a>
+      <a href="#">Missions</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Explore the Universe</h2>
+    <p>Join NovaSphere and begin your journey through stars, galaxies, and unknown worlds. The cosmos awaits you.</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <h3>Galactic News</h3>
+      <p>Stay up-to-date with the latest discoveries and space missions.</p>
+    </div>
+    <div class="card">
+      <h3>Virtual Tours</h3>
+      <p>Experience the Solar System and beyond with 3D simulations.</p>
+    </div>
+    <div class="card">
+      <h3>Space Missions</h3>
+      <p>Track upcoming and historical missions from all over the world.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 NovaSphere. All rights reserved.
+  </footer>
+
+</body>
+</html>
